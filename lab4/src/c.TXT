@@ -1,0 +1,36 @@
+|------------------------------------------------------------------------------------------|
+|                                      WinMTR statistics                                   |
+|                       Host              -   %  | Sent | Recv | Best | Avrg | Wrst | Last |
+|------------------------------------------------|------|------|------|------|------|------|
+|                               XiaoQiang -    0 |   14 |   14 |    0 |   12 |   73 |    1 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                          89.178.245.155 -    0 |   14 |   14 |    5 |   15 |   75 |    5 |
+|       82-126-190-195.static.sovintel.ru -    0 |   14 |   14 |    5 |   17 |   75 |    5 |
+|                             81.211.0.63 -    0 |   14 |   14 |   39 |   54 |  110 |   40 |
+|    UCOM-LLC.edge4.Stockholm2.Level3.net -    0 |   14 |   14 |   37 |   53 |  110 |   41 |
+|et-1-0-21-101.edge4.Stockholm2.Level3.net -    0 |   14 |   14 |   35 |   57 |  110 |   35 |
+|        ae2.3204.edge7.ams1.neo.colt.net -    0 |   14 |   14 |   51 |   61 |   95 |   52 |
+|                             4.68.39.154 -   29 |    7 |    5 |    0 |   63 |   69 |   65 |
+|         ae27-0.icr02.ams21.ntwk.msn.net -    0 |   14 |   14 |   60 |   77 |  121 |   61 |
+|          be122.ibr02.ams21.ntwk.msn.net -    0 |   14 |   14 |   64 |   68 |   95 |   67 |
+|            be7.ibr02.svg20.ntwk.msn.net -    0 |   14 |   14 |   75 |   89 |  179 |   75 |
+|            be9.owr02.svg20.ntwk.msn.net -    0 |   14 |   14 |   64 |   69 |   95 |   67 |
+|         po1012.rwa04.svg20.ntwk.msn.net -    0 |   14 |   14 |   71 |   83 |  179 |   71 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |    2 |    0 |    0 |    0 |    0 |    0 |
+|________________________________________________|______|______|______|______|______|______|
+   WinMTR v0.92 GPL V2 by Appnor MSP - Fully Managed Hosting & Cloud Provider
